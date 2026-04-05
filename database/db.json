@@ -1,3 +1,12 @@
 {
-  "clientes": []
+    "clientes": [
+        {
+            "id": 12,
+            "nome": "cleitom",
+            "telefone": "(88)981780262",
+            "email": "cleitom@gmail.com",
+            "status": "ATIVO",
+            "pagamentos": []
+        }
+    ]
 }
